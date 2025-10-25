@@ -1,0 +1,5 @@
+{
+  "name": "PWA Business Management Suite",
+  "description": "A comprehensive Progressive Web App to manage sales, stock, payments, and generate reports, designed for optimal performance both online and offline.",
+  "requestFramePermissions": []
+}
